@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+/* seções pousam um pouco abaixo do header fixo */
+section[id] {
+  scroll-margin-top: 5.75rem;
+}
