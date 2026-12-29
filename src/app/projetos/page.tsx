@@ -8,7 +8,7 @@ export const metadata: Metadata = {
 };
 
 const WHATSAPP_III =
-  "https://wa.me/48988279811?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Gran%20Vitta%20III%2C%20poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F";
+  "https://wa.me/5548988279811?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Gran%20Vitta%20III%2C%20poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F";
 
 export default function Projetos() {
   return (
