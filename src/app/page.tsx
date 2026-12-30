@@ -46,7 +46,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="p-8">
-                <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">Gran Vitta II</h3>
+                <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">GranVitta II</h3>
                 <p className="text-stone-500 text-sm mb-6">Forquilhas, São José - SC</p>
                 <div className="flex justify-between text-sm text-stone-600 border-t border-stone-200 pt-5">
                   <span className="flex items-center gap-2">📐 58m²</span>
@@ -64,7 +64,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="p-8">
-                <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">Gran Vitta G</h3>
+                <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">GranVitta G</h3>
                 <p className="text-stone-500 text-sm mb-6">Forquilhas, São José - SC</p>
                 <div className="flex justify-between text-sm text-stone-600 border-t border-stone-200 pt-5">
                   <span className="flex items-center gap-2">📐 78m²</span>
@@ -80,7 +80,7 @@ export default function Home() {
                   <div className="inline-block bg-[#B07D45] text-white text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-sm mb-4">
                     Em breve · mar/2027
                   </div>
-                  <h3 className="text-2xl md:text-3xl font-serif text-[#F5F1E8] mb-2">Gran Vitta III</h3>
+                  <h3 className="text-2xl md:text-3xl font-serif text-[#F5F1E8] mb-2">GranVitta III</h3>
                   <p className="text-stone-300 text-sm mb-6">São José - SC · 2 unidades</p>
                   <div className="flex gap-8 text-sm text-stone-300 border-t border-white/10 pt-5">
                     <span className="flex items-center gap-2">📐 50,48m² por unidade</span>
@@ -89,7 +89,7 @@ export default function Home() {
                 </div>
                 <div className="flex md:flex-col md:items-end items-center justify-between gap-6">
                   <p className="text-[#E0B477] font-serif text-7xl font-bold leading-none">III</p>
-                  <a href="https://wa.me/5548988279811?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Gran%20Vitta%20III%2C%20poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F"
+                  <a href="https://wa.me/5548988279811?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20GranVitta%20III%2C%20poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F"
                      target="_blank" rel="noopener noreferrer"
                      className="inline-block px-8 py-3 bg-[#B07D45] text-white font-bold uppercase tracking-widest text-sm rounded-sm hover:bg-[#9C6A36] transition-colors">
                     Quero saber mais
@@ -126,7 +126,7 @@ export default function Home() {
             </h2>
             <div className="w-16 h-1 bg-[#B07D45] mb-8"></div>
             <p className="text-stone-600 text-lg mb-6 leading-relaxed">
-              A Gran Vitta nasceu com o propósito de elevar o padrão da construção civil. Muito além de erguer paredes, nossa missão é construir lares que inspirem conforto, segurança e sofisticação para a sua família.
+              A GranVitta nasceu com o propósito de elevar o padrão da construção civil. Muito além de erguer paredes, nossa missão é construir lares que inspirem conforto, segurança e sofisticação para a sua família.
             </p>
             <p className="text-stone-600 text-lg leading-relaxed mb-8">
               Trabalhamos com projetos arquitetônicos inteligentes e um rigoroso controle de qualidade em cada etapa da obra, garantindo um investimento sólido e rentável no coração de São José.
@@ -137,10 +137,6 @@ export default function Home() {
                <div className="border-l-2 border-[#B07D45] pl-4">
                  <p className="text-3xl font-serif font-bold text-[#243B33]">100%</p>
                  <p className="text-sm text-stone-500 uppercase tracking-wider">Compromisso</p>
-               </div>
-               <div className="border-l-2 border-[#B07D45] pl-4 ml-4">
-                 <p className="text-3xl font-serif font-bold text-[#243B33]">Premium</p>
-                 <p className="text-sm text-stone-500 uppercase tracking-wider">Acabamento</p>
                </div>
             </div>
           </div>
@@ -219,7 +215,7 @@ export default function Home() {
 
         {/* Linha de Direitos Autorais */}
         <div className="max-w-7xl mx-auto border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-stone-400">
-          <p>© 2026 Gran Vitta Incorporadora. Todos os direitos reservados.</p>
+          <p>© 2026 GranVitta Incorporadora. Todos os direitos reservados.</p>
           <p>Desenvolvido com excelência</p>
         </div>
       </footer>

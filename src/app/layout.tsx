@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Gran Vitta - Construtora",
-  description: "Gran Vitta - Construtora especializada em construção civil, oferecendo serviços de alta qualidade e inovação para transformar seus projetos em realidade.",
+  title: "GranVitta - Construtora",
+  description: "GranVitta - Construtora especializada em construção civil, oferecendo serviços de alta qualidade e inovação para transformar seus projetos em realidade.",
 };
 
 export default function RootLayout({
@@ -40,7 +40,7 @@ export default function RootLayout({
             <div className="cursor-pointer shrink-0">
               <Image
                 src="/logo-header-v2.png"
-                alt="Granvitta Incorporadora"
+                alt="GranVitta Incorporadora"
                 width={70}
                 height={52}
                 className="object-contain"

@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Empreendimentos | Gran Vitta",
+  title: "Empreendimentos | GranVitta",
   description:
-    "Todos os empreendimentos da Gran Vitta Incorporadora — casas entregues e novas obras em São José - SC.",
+    "Todos os empreendimentos da GranVitta Incorporadora — casas entregues e novas obras em São José - SC.",
 };
 
 const WHATSAPP_III =
-  "https://wa.me/5548988279811?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20Gran%20Vitta%20III%2C%20poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F";
+  "https://wa.me/5548988279811?text=Ol%C3%A1%21%20Tenho%20interesse%20no%20GranVitta%20III%2C%20poderiam%20me%20enviar%20mais%20informa%C3%A7%C3%B5es%3F";
 
 export default function Projetos() {
   return (
@@ -22,7 +22,7 @@ export default function Projetos() {
           </h1>
           <div className="w-20 h-1 bg-[#B07D45] mx-auto mb-6"></div>
           <p className="text-stone-300 text-sm uppercase tracking-widest">
-            A história da Gran Vitta — obra por obra
+            A história da GranVitta — obra por obra
           </p>
         </div>
       </section>
@@ -40,7 +40,7 @@ export default function Projetos() {
               </div>
             </div>
             <div className="p-8">
-              <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">Gran Vitta G</h3>
+              <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">GranVitta G</h3>
               <p className="text-stone-500 text-sm mb-6">Forquilhas, São José - SC</p>
               <div className="flex justify-between text-sm text-stone-600 border-t border-stone-200 pt-5">
                 <span className="flex items-center gap-2">📐 78m²</span>
@@ -58,7 +58,7 @@ export default function Projetos() {
               </div>
             </div>
             <div className="p-8">
-              <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">Gran Vitta II</h3>
+              <h3 className="text-2xl font-serif text-[#243B33] mb-2 group-hover:text-[#9C6A36] transition-colors">GranVitta II</h3>
               <p className="text-stone-500 text-sm mb-6">Forquilhas, São José - SC</p>
               <div className="flex justify-between text-sm text-stone-600 border-t border-stone-200 pt-5">
                 <span className="flex items-center gap-2">📐 58m²</span>
@@ -76,7 +76,7 @@ export default function Projetos() {
               </div>
             </div>
             <div className="p-8 flex-1 flex flex-col">
-              <h3 className="text-2xl font-serif text-[#F5F1E8] mb-2">Gran Vitta III</h3>
+              <h3 className="text-2xl font-serif text-[#F5F1E8] mb-2">GranVitta III</h3>
               <p className="text-stone-300 text-sm mb-6">São José - SC · 2 unidades</p>
               <div className="flex justify-between text-sm text-stone-300 border-t border-white/10 pt-5 mb-8">
                 <span className="flex items-center gap-2">📐 50,48m² por unidade</span>
