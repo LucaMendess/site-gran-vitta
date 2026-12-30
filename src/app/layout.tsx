@@ -17,8 +17,17 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GranVitta - Construtora",
-  description: "GranVitta - Construtora especializada em construção civil, oferecendo serviços de alta qualidade e inovação para transformar seus projetos em realidade.",
+  title: "GranVitta Incorporadora | Casas em São José - SC",
+  description:
+    "GranVitta Incorporadora: obras entregues com qualidade e prazo cumprido em São José/SC. Conheça os empreendimentos entregues e a GranVitta III — março/2027.",
+  openGraph: {
+    title: "GranVitta Incorporadora",
+    description:
+      "Casas entregues com qualidade em São José/SC. Próximo empreendimento: GranVitta III — março/2027.",
+    type: "website",
+    locale: "pt_BR",
+    siteName: "GranVitta Incorporadora",
+  },
 };
 
 export default function RootLayout({
