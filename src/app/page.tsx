@@ -216,7 +216,6 @@ export default function Home() {
         {/* Linha de Direitos Autorais */}
         <div className="max-w-7xl mx-auto border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-stone-400">
           <p>© 2026 GranVitta Incorporadora. Todos os direitos reservados.</p>
-          <p>Desenvolvido com excelência</p>
         </div>
       </footer>
 
