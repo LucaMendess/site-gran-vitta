@@ -40,9 +40,9 @@ export default function Home() {
             {/* CARD */}
             <div className="bg-white border border-stone-200 rounded-sm overflow-hidden group cursor-pointer hover:border-[#B07D45]/60 transition-all duration-300 hover:shadow-xl">
               <div className="h-72 overflow-hidden relative">
-                <div className="absolute inset-0 bg-[url('/granvittaII-1.jpeg')] bg-cover bg-center group-hover:scale-110 group-hover:grayscale-0 transition-all duration-700 grayscale"></div>
+                <div className="absolute inset-0 bg-[url('/granvittaII-1.jpeg')] bg-cover bg-center group-hover:scale-110 transition-all duration-700"></div>
                 <div className="absolute top-4 right-4 bg-white/90 text-stone-900 text-xs font-bold uppercase tracking-wider py-1 px-3 rounded-sm">
-                  Entregue
+                  100% Vendida
                 </div>
               </div>
               <div className="p-8">
